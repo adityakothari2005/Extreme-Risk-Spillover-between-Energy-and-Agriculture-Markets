@@ -1,0 +1,20 @@
+Source File,Graph Title,Saved Path
+CoVaR_Ln.Returns._CORN_given_Ln.Returns._BRENT.CRUDE.OIL.csv,CoVaR(Corn | Brent Crude Oil) and VaR(Corn),/content/CoVaR_Plots/CoVaR_Corn_given_BrentCrudeOil_plot.png
+CoVaR_Ln.Returns._CORN_given_Ln.Returns._WTI.csv,CoVaR(Corn | Wti) and VaR(Corn),/content/CoVaR_Plots/CoVaR_Corn_given_Wti_plot.png
+CoVaR_Ln.Returns._COTTON_given_Ln.Returns._WTI.csv,CoVaR(Cotton | Wti) and VaR(Cotton),/content/CoVaR_Plots/CoVaR_Cotton_given_Wti_plot.png
+CoVaR_Ln.Returns._LEAN.HOGS_given_Ln.Returns._NATURAL.GAS.csv,CoVaR(Lean Hogs | Natural Gas) and VaR(Lean Hogs),/content/CoVaR_Plots/CoVaR_LeanHogs_given_NaturalGas_plot.png
+CoVaR_Ln.Returns._SOYABEAN_given_Ln.Returns._WTI.csv,CoVaR(Soyabean | Wti) and VaR(Soyabean),/content/CoVaR_Plots/CoVaR_Soyabean_given_Wti_plot.png
+CoVaR_Ln.Returns._SOYABEAN_given_Ln.Returns._BRENT.CRUDE.OIL.csv,CoVaR(Soyabean | Brent Crude Oil) and VaR(Soyabean),/content/CoVaR_Plots/CoVaR_Soyabean_given_BrentCrudeOil_plot.png
+CoVaR_Ln.Returns._COTTON_given_Ln.Returns._NATURAL.GAS.csv,CoVaR(Cotton | Natural Gas) and VaR(Cotton),/content/CoVaR_Plots/CoVaR_Cotton_given_NaturalGas_plot.png
+CoVaR_Ln.Returns._COTTON_given_Ln.Returns._BRENT.CRUDE.OIL.csv,CoVaR(Cotton | Brent Crude Oil) and VaR(Cotton),/content/CoVaR_Plots/CoVaR_Cotton_given_BrentCrudeOil_plot.png
+CoVaR_Ln.Returns._LIVE.CATTLE_given_Ln.Returns._WTI.csv,CoVaR(Live Cattle | Wti) and VaR(Live Cattle),/content/CoVaR_Plots/CoVaR_LiveCattle_given_Wti_plot.png
+CoVaR_Ln.Returns._SOYABEAN_given_Ln.Returns._NATURAL.GAS.csv,CoVaR(Soyabean | Natural Gas) and VaR(Soyabean),/content/CoVaR_Plots/CoVaR_Soyabean_given_NaturalGas_plot.png
+CoVaR_Ln.Returns._LEAN.HOGS_given_Ln.Returns._WTI.csv,CoVaR(Lean Hogs | Wti) and VaR(Lean Hogs),/content/CoVaR_Plots/CoVaR_LeanHogs_given_Wti_plot.png
+CoVaR_Ln.Returns._WHEAT_given_Ln.Returns._BRENT.CRUDE.OIL.csv,CoVaR(Wheat | Brent Crude Oil) and VaR(Wheat),/content/CoVaR_Plots/CoVaR_Wheat_given_BrentCrudeOil_plot.png
+CoVaR_Ln.Returns._LEAN.HOGS_given_Ln.Returns._BRENT.CRUDE.OIL.csv,CoVaR(Lean Hogs | Brent Crude Oil) and VaR(Lean Hogs),/content/CoVaR_Plots/CoVaR_LeanHogs_given_BrentCrudeOil_plot.png
+CoVaR_Ln.Returns._LIVE.CATTLE_given_Ln.Returns._NATURAL.GAS.csv,CoVaR(Live Cattle | Natural Gas) and VaR(Live Cattle),/content/CoVaR_Plots/CoVaR_LiveCattle_given_NaturalGas_plot.png
+CoVaR_Ln.Returns._LIVE.CATTLE_given_Ln.Returns._BRENT.CRUDE.OIL.csv,CoVaR(Live Cattle | Brent Crude Oil) and VaR(Live Cattle),/content/CoVaR_Plots/CoVaR_LiveCattle_given_BrentCrudeOil_plot.png
+CoVaR_Ln.Returns._WHEAT_given_Ln.Returns._WTI.csv,CoVaR(Wheat | Wti) and VaR(Wheat),/content/CoVaR_Plots/CoVaR_Wheat_given_Wti_plot.png
+CoVaR_Ln.Returns._CORN_given_Ln.Returns._NATURAL.GAS.csv,CoVaR(Corn | Natural Gas) and VaR(Corn),/content/CoVaR_Plots/CoVaR_Corn_given_NaturalGas_plot.png
+CoVaR_Ln.Returns._WHEAT_given_Ln.Returns._NATURAL.GAS.csv,CoVaR(Wheat | Natural Gas) and VaR(Wheat),/content/CoVaR_Plots/CoVaR_Wheat_given_NaturalGas_plot.png
+CoVaR_Ln.Returns._Feeder.Cattle_given_Ln.Returns._WTI.csv,CoVaR(Feeder Cattle | Wti) and VaR(Feeder Cattle),/content/CoVaR_Plots/CoVaR_FeederCattle_given_Wti_plot.png

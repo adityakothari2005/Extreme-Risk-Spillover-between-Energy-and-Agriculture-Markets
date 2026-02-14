@@ -1,0 +1,95 @@
+Pairwise Granger causality results
+File: C:/Users/shwet/Downloads/Returns_Data  (1).xlsx 
+Sheet: DATASET and RETURNS 
+
+                           X                           Y lag n_obs  F_statistic      p_value            Result Note
+ Ln.Returns._BRENT.CRUDE.OIL             Ln.Returns._WTI   3  6358 11.595619959 1.413338e-07         Reject H0     
+     Ln.Returns._NATURAL.GAS             Ln.Returns._WTI   2  6358  3.209907433 4.042584e-02         Reject H0     
+           Ln.Returns._WHEAT             Ln.Returns._WTI   1  6358  3.350955825 6.721281e-02 Fail to Reject H0     
+            Ln.Returns._CORN             Ln.Returns._WTI   1  6358  0.831243455 3.619478e-01 Fail to Reject H0     
+        Ln.Returns._SOYABEAN             Ln.Returns._WTI   1  6358  2.055374254 1.517192e-01 Fail to Reject H0     
+          Ln.Returns._COTTON             Ln.Returns._WTI   3  6358  2.938930237 3.190689e-02         Reject H0     
+       Ln.Returns._LEAN.HOGS             Ln.Returns._WTI   3  6358  1.620773268 1.822753e-01 Fail to Reject H0     
+     Ln.Returns._LIVE.CATTLE             Ln.Returns._WTI   1  6358  0.337369036 5.613724e-01 Fail to Reject H0     
+   Ln.Returns._Feeder.Cattle             Ln.Returns._WTI   4  6354  3.425402476 8.356787e-03         Reject H0     
+             Ln.Returns._WTI Ln.Returns._BRENT.CRUDE.OIL   3  6358  0.770354616 5.104503e-01 Fail to Reject H0     
+     Ln.Returns._NATURAL.GAS Ln.Returns._BRENT.CRUDE.OIL   1  6360  5.759022144 1.643280e-02         Reject H0     
+           Ln.Returns._WHEAT Ln.Returns._BRENT.CRUDE.OIL   1  6360  3.199414968 7.371223e-02 Fail to Reject H0     
+            Ln.Returns._CORN Ln.Returns._BRENT.CRUDE.OIL   1  6360  1.622656271 2.027684e-01 Fail to Reject H0     
+        Ln.Returns._SOYABEAN Ln.Returns._BRENT.CRUDE.OIL   1  6360  2.166375819 1.411078e-01 Fail to Reject H0     
+          Ln.Returns._COTTON Ln.Returns._BRENT.CRUDE.OIL   1  6360  0.079137981 7.784782e-01 Fail to Reject H0     
+       Ln.Returns._LEAN.HOGS Ln.Returns._BRENT.CRUDE.OIL   1  6360  0.544977056 4.604046e-01 Fail to Reject H0     
+     Ln.Returns._LIVE.CATTLE Ln.Returns._BRENT.CRUDE.OIL   1  6360  0.014232691 9.050408e-01 Fail to Reject H0     
+   Ln.Returns._Feeder.Cattle Ln.Returns._BRENT.CRUDE.OIL   4  6356  4.241557132 1.979986e-03         Reject H0     
+             Ln.Returns._WTI     Ln.Returns._NATURAL.GAS   2  6358  4.304816264 1.354279e-02         Reject H0     
+ Ln.Returns._BRENT.CRUDE.OIL     Ln.Returns._NATURAL.GAS   1  6360  4.930191970 2.642652e-02         Reject H0     
+           Ln.Returns._WHEAT     Ln.Returns._NATURAL.GAS   1  6360  0.702047491 4.021281e-01 Fail to Reject H0     
+            Ln.Returns._CORN     Ln.Returns._NATURAL.GAS   1  6360  2.306386094 1.288930e-01 Fail to Reject H0     
+        Ln.Returns._SOYABEAN     Ln.Returns._NATURAL.GAS   1  6360  1.272648338 2.593130e-01 Fail to Reject H0     
+          Ln.Returns._COTTON     Ln.Returns._NATURAL.GAS   1  6360  4.357870292 3.687806e-02         Reject H0     
+       Ln.Returns._LEAN.HOGS     Ln.Returns._NATURAL.GAS   3  6360  1.505904487 2.108265e-01 Fail to Reject H0     
+     Ln.Returns._LIVE.CATTLE     Ln.Returns._NATURAL.GAS   1  6360  0.009237427 9.234350e-01 Fail to Reject H0     
+   Ln.Returns._Feeder.Cattle     Ln.Returns._NATURAL.GAS   1  6356  0.023624732 8.778485e-01 Fail to Reject H0     
+             Ln.Returns._WTI           Ln.Returns._WHEAT   1  6358  0.002189825 9.626776e-01 Fail to Reject H0     
+ Ln.Returns._BRENT.CRUDE.OIL           Ln.Returns._WHEAT   1  6360  0.273207822 6.012062e-01 Fail to Reject H0     
+     Ln.Returns._NATURAL.GAS           Ln.Returns._WHEAT   1  6360  1.106004213 2.929922e-01 Fail to Reject H0     
+            Ln.Returns._CORN           Ln.Returns._WHEAT   4  6360  4.823982181 6.956182e-04         Reject H0     
+        Ln.Returns._SOYABEAN           Ln.Returns._WHEAT   1  6360  4.316887855 3.777593e-02         Reject H0     
+          Ln.Returns._COTTON           Ln.Returns._WHEAT   4  6360  0.997454283 4.074705e-01 Fail to Reject H0     
+       Ln.Returns._LEAN.HOGS           Ln.Returns._WHEAT   1  6360  0.388692463 5.330099e-01 Fail to Reject H0     
+     Ln.Returns._LIVE.CATTLE           Ln.Returns._WHEAT   1  6360  0.486399853 4.855632e-01 Fail to Reject H0     
+   Ln.Returns._Feeder.Cattle           Ln.Returns._WHEAT   1  6356  0.308020647 5.789169e-01 Fail to Reject H0     
+             Ln.Returns._WTI            Ln.Returns._CORN   1  6358  0.844551689 3.581331e-01 Fail to Reject H0     
+ Ln.Returns._BRENT.CRUDE.OIL            Ln.Returns._CORN   1  6360  0.817271270 3.660135e-01 Fail to Reject H0     
+     Ln.Returns._NATURAL.GAS            Ln.Returns._CORN   1  6360  0.021466552 8.835197e-01 Fail to Reject H0     
+           Ln.Returns._WHEAT            Ln.Returns._CORN   4  6360  3.379263021 9.055345e-03         Reject H0     
+        Ln.Returns._SOYABEAN            Ln.Returns._CORN   2  6360  6.377805977 1.709744e-03         Reject H0     
+          Ln.Returns._COTTON            Ln.Returns._CORN   1  6360  0.009407180 9.227369e-01 Fail to Reject H0     
+       Ln.Returns._LEAN.HOGS            Ln.Returns._CORN   3  6360  0.876709093 4.522909e-01 Fail to Reject H0     
+     Ln.Returns._LIVE.CATTLE            Ln.Returns._CORN   1  6360  0.018226430 8.926120e-01 Fail to Reject H0     
+   Ln.Returns._Feeder.Cattle            Ln.Returns._CORN   1  6356  0.071821641 7.887114e-01 Fail to Reject H0     
+             Ln.Returns._WTI        Ln.Returns._SOYABEAN   1  6358  0.013942969 9.060077e-01 Fail to Reject H0     
+ Ln.Returns._BRENT.CRUDE.OIL        Ln.Returns._SOYABEAN   1  6360  1.282702747 2.574398e-01 Fail to Reject H0     
+     Ln.Returns._NATURAL.GAS        Ln.Returns._SOYABEAN   1  6360  0.936060266 3.333299e-01 Fail to Reject H0     
+           Ln.Returns._WHEAT        Ln.Returns._SOYABEAN   1  6360  1.214583189 2.704681e-01 Fail to Reject H0     
+            Ln.Returns._CORN        Ln.Returns._SOYABEAN   2  6360  0.402725634 6.685126e-01 Fail to Reject H0     
+          Ln.Returns._COTTON        Ln.Returns._SOYABEAN   1  6360  0.041429187 8.387182e-01 Fail to Reject H0     
+       Ln.Returns._LEAN.HOGS        Ln.Returns._SOYABEAN   1  6360  4.701065856 3.018090e-02         Reject H0     
+     Ln.Returns._LIVE.CATTLE        Ln.Returns._SOYABEAN   1  6360  0.706271198 4.007161e-01 Fail to Reject H0     
+   Ln.Returns._Feeder.Cattle        Ln.Returns._SOYABEAN   1  6356  0.689317301 4.064279e-01 Fail to Reject H0     
+             Ln.Returns._WTI          Ln.Returns._COTTON   3  6358  0.099653321 9.602209e-01 Fail to Reject H0     
+ Ln.Returns._BRENT.CRUDE.OIL          Ln.Returns._COTTON   1  6360  0.437124844 5.085374e-01 Fail to Reject H0     
+     Ln.Returns._NATURAL.GAS          Ln.Returns._COTTON   1  6360  2.030760497 1.541926e-01 Fail to Reject H0     
+           Ln.Returns._WHEAT          Ln.Returns._COTTON   4  6360  4.579314621 1.081168e-03         Reject H0     
+            Ln.Returns._CORN          Ln.Returns._COTTON   1  6360  0.394999416 5.297057e-01 Fail to Reject H0     
+        Ln.Returns._SOYABEAN          Ln.Returns._COTTON   1  6360  1.624180255 2.025565e-01 Fail to Reject H0     
+       Ln.Returns._LEAN.HOGS          Ln.Returns._COTTON   3  6360  1.541384671 2.015919e-01 Fail to Reject H0     
+     Ln.Returns._LIVE.CATTLE          Ln.Returns._COTTON   1  6360  0.663072501 4.155078e-01 Fail to Reject H0     
+   Ln.Returns._Feeder.Cattle          Ln.Returns._COTTON   1  6356  0.057322418 8.107869e-01 Fail to Reject H0     
+             Ln.Returns._WTI       Ln.Returns._LEAN.HOGS   3  6358  1.804438520 1.440328e-01 Fail to Reject H0     
+ Ln.Returns._BRENT.CRUDE.OIL       Ln.Returns._LEAN.HOGS   1  6360  0.070885874 7.900599e-01 Fail to Reject H0     
+     Ln.Returns._NATURAL.GAS       Ln.Returns._LEAN.HOGS   3  6360  4.815510022 2.373211e-03         Reject H0     
+           Ln.Returns._WHEAT       Ln.Returns._LEAN.HOGS   1  6360  1.214710063 2.704430e-01 Fail to Reject H0     
+            Ln.Returns._CORN       Ln.Returns._LEAN.HOGS   3  6360  1.451434191 2.257687e-01 Fail to Reject H0     
+        Ln.Returns._SOYABEAN       Ln.Returns._LEAN.HOGS   1  6360  1.513626508 2.186321e-01 Fail to Reject H0     
+          Ln.Returns._COTTON       Ln.Returns._LEAN.HOGS   3  6360  1.628520803 1.804857e-01 Fail to Reject H0     
+     Ln.Returns._LIVE.CATTLE       Ln.Returns._LEAN.HOGS   1  6360  0.007728516 9.299494e-01 Fail to Reject H0     
+   Ln.Returns._Feeder.Cattle       Ln.Returns._LEAN.HOGS   1  6356  1.568361919 2.104912e-01 Fail to Reject H0     
+             Ln.Returns._WTI     Ln.Returns._LIVE.CATTLE   1  6358  0.247529754 6.188371e-01 Fail to Reject H0     
+ Ln.Returns._BRENT.CRUDE.OIL     Ln.Returns._LIVE.CATTLE   1  6360  2.987551097 8.395554e-02 Fail to Reject H0     
+     Ln.Returns._NATURAL.GAS     Ln.Returns._LIVE.CATTLE   1  6360  0.907034912 3.409386e-01 Fail to Reject H0     
+           Ln.Returns._WHEAT     Ln.Returns._LIVE.CATTLE   1  6360  1.200582061 2.732469e-01 Fail to Reject H0     
+            Ln.Returns._CORN     Ln.Returns._LIVE.CATTLE   1  6360  0.017390341 8.950894e-01 Fail to Reject H0     
+        Ln.Returns._SOYABEAN     Ln.Returns._LIVE.CATTLE   1  6360  0.113685344 7.359979e-01 Fail to Reject H0     
+          Ln.Returns._COTTON     Ln.Returns._LIVE.CATTLE   1  6360  0.447927949 5.033449e-01 Fail to Reject H0     
+       Ln.Returns._LEAN.HOGS     Ln.Returns._LIVE.CATTLE   1  6360  0.512047665 4.742801e-01 Fail to Reject H0     
+   Ln.Returns._Feeder.Cattle     Ln.Returns._LIVE.CATTLE   4  6356  5.157030434 3.804183e-04         Reject H0     
+             Ln.Returns._WTI   Ln.Returns._Feeder.Cattle   4  6354  0.642955942 6.318431e-01 Fail to Reject H0     
+ Ln.Returns._BRENT.CRUDE.OIL   Ln.Returns._Feeder.Cattle   4  6356  2.811216790 2.402894e-02         Reject H0     
+     Ln.Returns._NATURAL.GAS   Ln.Returns._Feeder.Cattle   1  6356  0.044352067 8.332067e-01 Fail to Reject H0     
+           Ln.Returns._WHEAT   Ln.Returns._Feeder.Cattle   1  6356  0.091572348 7.621976e-01 Fail to Reject H0     
+            Ln.Returns._CORN   Ln.Returns._Feeder.Cattle   1  6356  0.082264386 7.742613e-01 Fail to Reject H0     
+        Ln.Returns._SOYABEAN   Ln.Returns._Feeder.Cattle   1  6356  0.034001311 8.537099e-01 Fail to Reject H0     
+          Ln.Returns._COTTON   Ln.Returns._Feeder.Cattle   1  6356  0.321170348 5.709252e-01 Fail to Reject H0     
+       Ln.Returns._LEAN.HOGS   Ln.Returns._Feeder.Cattle   1  6356  0.680161581 4.095621e-01 Fail to Reject H0     
+     Ln.Returns._LIVE.CATTLE   Ln.Returns._Feeder.Cattle   4  6356  4.873095356 6.365312e-04         Reject H0     

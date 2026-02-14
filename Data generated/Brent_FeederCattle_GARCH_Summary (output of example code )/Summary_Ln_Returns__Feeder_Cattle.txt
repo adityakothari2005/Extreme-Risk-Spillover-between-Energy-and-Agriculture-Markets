@@ -1,0 +1,102 @@
+
+*---------------------------------*
+*          GARCH Model Fit        *
+*---------------------------------*
+
+Conditional Variance Dynamics 	
+-----------------------------------
+GARCH Model	: sGARCH(1,1)
+Mean Model	: ARFIMA(1,d,0)
+Distribution	: std 
+
+Optimal Parameters
+------------------------------------
+        Estimate  Std. Error    t value Pr(>|t|)
+mu      0.031184    0.009262   3.366995 0.000760
+ar1     0.052772    0.017433   3.027192 0.002468
+arfima  0.000102    0.013517   0.007566 0.993963
+omega   0.015179    0.002453   6.187567 0.000000
+alpha1  0.038414    0.004128   9.306252 0.000000
+beta1   0.952633    0.002888 329.851783 0.000000
+shape   3.127818    0.143471  21.801110 0.000000
+
+Robust Standard Errors:
+        Estimate  Std. Error    t value Pr(>|t|)
+mu      0.031184    0.009368   3.328570 0.000873
+ar1     0.052772    0.016999   3.104327 0.001907
+arfima  0.000102    0.013255   0.007716 0.993844
+omega   0.015179    0.003779   4.016319 0.000059
+alpha1  0.038414    0.005627   6.826923 0.000000
+beta1   0.952633    0.002442 390.063799 0.000000
+shape   3.127818    0.170019  18.396921 0.000000
+
+LogLikelihood : -7976.639 
+
+Information Criteria
+------------------------------------
+                   
+Akaike       2.5122
+Bayes        2.5196
+Shibata      2.5122
+Hannan-Quinn 2.5147
+
+Weighted Ljung-Box Test on Standardized Residuals
+------------------------------------
+                        statistic p-value
+Lag[1]                     0.2225  0.6372
+Lag[2*(p+q)+(p+q)-1][2]    0.2604  0.9967
+Lag[4*(p+q)+(p+q)-1][5]    1.6581  0.8064
+d.o.f=1
+H0 : No serial correlation
+
+Weighted Ljung-Box Test on Standardized Squared Residuals
+------------------------------------
+                        statistic p-value
+Lag[1]                    0.06943  0.7922
+Lag[2*(p+q)+(p+q)-1][5]   0.31261  0.9824
+Lag[4*(p+q)+(p+q)-1][9]   1.11429  0.9810
+d.o.f=2
+
+Weighted ARCH LM Tests
+------------------------------------
+            Statistic Shape Scale P-Value
+ARCH Lag[3]   0.02518 0.500 2.000  0.8739
+ARCH Lag[5]   0.43136 1.440 1.667  0.9037
+ARCH Lag[7]   0.80471 2.315 1.543  0.9431
+
+Nyblom stability test
+------------------------------------
+Joint Statistic:  6.774
+Individual Statistics:             
+mu     0.1288
+ar1    0.3553
+arfima 0.7300
+omega  4.2082
+alpha1 2.4280
+beta1  2.8198
+shape  3.4262
+
+Asymptotic Critical Values (10% 5% 1%)
+Joint Statistic:     	 1.69 1.9 2.35
+Individual Statistic:	 0.35 0.47 0.75
+
+Sign Bias Test
+------------------------------------
+                   t-value     prob sig
+Sign Bias           0.5169 0.605250    
+Negative Sign Bias  1.6342 0.102270    
+Positive Sign Bias  2.7168 0.006609 ***
+Joint Effect       11.7677 0.008223 ***
+
+
+Adjusted Pearson Goodness-of-Fit Test:
+------------------------------------
+  group statistic p-value(g-1)
+1    20     37.22     0.007456
+2    30     47.09     0.018215
+3    40     65.21     0.005321
+4    50     64.64     0.066365
+
+
+Elapsed time : 36.08718 
+
