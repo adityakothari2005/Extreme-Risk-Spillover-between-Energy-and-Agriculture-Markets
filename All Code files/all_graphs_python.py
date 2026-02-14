@@ -10,6 +10,7 @@ import shutil
 # =====================================
 # Part 1 — Bulk CoVaR–VaR Plot Generator
 # =====================================
+#CODE
 
 output_folder = "./CoVaR_Plots"
 os.makedirs(output_folder, exist_ok=True)
